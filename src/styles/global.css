@@ -530,6 +530,20 @@ ol {
   background: #f0ebde; /* warm placeholder while loading */
 }
 
+/* Center standalone figure images (ones narrower than the column via max-width).
+   Only direct children, so side-by-side flex layouts are unaffected. */
+.post figure > img,
+.post figure > video {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Same, when the image is wrapped in a link (figure > a > img). */
+.post figure > a {
+  display: flex;
+  justify-content: center;
+}
+
 .post figure svg {
   border-radius: 0;
   background: transparent; /* the stat cards */

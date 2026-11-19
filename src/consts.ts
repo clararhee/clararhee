@@ -30,8 +30,10 @@ export const RSS_TITLE = `${SITE.wordmark} — ${SITE.author}`;
 // round section header on the home page). Falls back to a prettified slug.
 export const SERIES_TITLES: Record<string, string> = {
   'round-1': 'Round 1 · Roblox',
+  'round-2': 'Round 2 · Steam',
 };
 
 export const SERIES_DESCRIPTIONS: Record<string, string> = {
   'round-1': 'Four months, two games, and what I learned.',
+  'round-2': 'Building on Steam, and learning to be found.',
 };

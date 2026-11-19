@@ -23,3 +23,6 @@ npm-debug.log*
 /article_*
 /draft_md/
 /CONTENT_GUIDE.md
+
+# macOS resource-fork files (created on exFAT/external volumes)
+._*
