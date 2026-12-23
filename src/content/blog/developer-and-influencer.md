@@ -4,7 +4,7 @@ description: "Five months of building, and then the question I hadn't really tho
 pubDate: 2026-11-19
 tags: ["solo-dev", "marketing", "steam", "indie"]
 series: "round-2"
-order: 1
+order: 2
 draft: false
 ---
 

@@ -4,7 +4,7 @@ description: "My first 2D game, one room I made four times, and what happens whe
 pubDate: 2026-12-23
 tags: ["solo-dev", "steam", "gamedev", "indie"]
 series: "round-2"
-order: 2
+order: 1
 draft: false
 ---
 
