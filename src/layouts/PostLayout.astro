@@ -61,15 +61,6 @@ const isoDate = pubDate.toISOString();
       <label for="lang-ko" class="opt">KO</label>
     </div>
 
-    {
-      startHere && (
-        <p class="series-note">
-          Part of {seriesName}. New here? Start with{' '}
-          <a href={`/blog/${startHere.slug}/`}>{startHere.data.title}</a>.
-        </p>
-      )
-    }
-
     <slot />
 
     <Subscribe />
